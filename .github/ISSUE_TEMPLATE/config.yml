@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: ZAMPP Community Support
+    url: https://github.com/zampp-project/xampp4/discussions
+    about: Ask questions, get help with configuration or suggest a feature.
+  - name: ZAMPP application bugs
+    url: https://github.com/zampp-project/xampp4/issues/new?template=bug_report.yml
+    about: Report a problem with ZAMPP or the Control Panel.

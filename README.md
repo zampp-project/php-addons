@@ -48,4 +48,4 @@ If a version is missing, check for an extra folder between `php_versions\` and t
 
 Existing Control Panels can continue using the [original 4.0.5 release assets](https://github.com/zampp-project/xampp4/releases/tag/4.0.5). You can use these packages with ZAMPP 5.0.0 without installing 4.0.5.
 
-[Community support](https://community.zampp.org/) · [Report a package issue](https://github.com/zampp-project/php-addons/issues)
+[Community support on GitHub Discussions](https://github.com/zampp-project/xampp4/discussions) · [Report a PHP add-on bug](https://github.com/zampp-project/php-addons/issues/new?template=bug_report.yml)

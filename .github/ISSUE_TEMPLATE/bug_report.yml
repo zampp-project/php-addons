@@ -1,0 +1,88 @@
+name: PHP add-on bug report
+description: Report a download, checksum, archive or runtime problem with a ZAMPP PHP package.
+title: "[PHP add-on bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For setup questions or troubleshooting, ask in [ZAMPP Discussions](https://github.com/zampp-project/xampp4/discussions).
+        Search [existing issues](https://github.com/zampp-project/php-addons/issues) before filing a report.
+
+        **This report is public.** Remove passwords, tokens, personal data and private paths from logs and screenshots. Do not post security vulnerabilities here.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+        - Download or checksum
+        - ZIP contents or extraction
+        - PHP detection or switching
+        - PHP CLI
+        - Apache integration
+        - Extension or configuration
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: package
+    attributes:
+      label: "PHP ZIP filename or version"
+      placeholder: "php-8.5.14-addon.zip"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: "Download source"
+      placeholder: "Release URL or Control Panel Update Manager"
+    validations:
+      required: false
+  - type: input
+    id: zampp
+    attributes:
+      label: "ZAMPP version"
+      placeholder: "5.0.0 or unknown"
+    validations:
+      required: false
+  - type: input
+    id: windows
+    attributes:
+      label: "Windows edition, build and architecture"
+      placeholder: "Windows 11 Pro, build 26300, x64"
+    validations:
+      required: false
+  - type: input
+    id: runtime
+    attributes:
+      label: "How are you running PHP?"
+      placeholder: "Apache, CLI or download only"
+    validations:
+      required: false
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to reproduce"
+      placeholder: "1. Open …\n2. Select …\n3. Observe …"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Expected result"
+      placeholder: "What should have happened?"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "Actual result"
+      placeholder: "What happened instead? Include the exact error if available."
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: "Checksums, logs or screenshots"
+      placeholder: "For checksum problems, include the expected and actual SHA-256 values."
+    validations:
+      required: false
